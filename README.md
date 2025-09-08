@@ -31,9 +31,9 @@ Currently pursuing my **Bachelor’s degree in Computer Science**, I’m continu
 ---
 
 ### 📫 How to Connect
-- **LinkedIn:** [Shane Stroud](https://linkedin.com/in/sstroud01)  
-- **Portfolio:** [My Portfolio](https://www.sstroud01-portfolio.com)  
-- **Email:** [sstroud01@example.com](mailto:sstroud01@example.com)  
+- **Gethub:** sstroud01 
+- **Canvas:**   sstroud01@rio.edu  
+- **Outlook:** [sstroud01@example.com](mailto:sstroud01@example.com)  
 
 ---
 
